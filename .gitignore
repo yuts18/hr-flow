@@ -1,0 +1,30 @@
+# Secrets and environment-specific configuration
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and build output
+**/node_modules/
+**/dist/
+**/dist-ssr/
+*.local
+
+# Uploaded HR documents and local runtime data
+server/uploads/
+*.log
+
+# Generated Prisma client and local backups
+server/src/generated/prisma/
+**/*.backup.*
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local agent runtime files
+.github/modernize/.runtime/
